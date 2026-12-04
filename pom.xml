@@ -261,6 +261,39 @@
 
         <!-- VALIDATION SCHEMA FILE NAME PREFIX -->
         <validation.schema.prefix>validation-</validation.schema.prefix>
+        <!-- VALIDATION SCHEMA NAMES: needed by SchemaResolver/SchemaRegistry via model.module.properties -->
+        <!-- cores -->
+        <validation.assembly.bson.schema.name>${validation.schema.prefix}${core.assembly.json.schema.name}</validation.assembly.bson.schema.name>
+        <validation.polymer.entity.instance.bson.schema.name>${validation.schema.prefix}${core.polymer.entity.instance.json.schema.name}</validation.polymer.entity.instance.bson.schema.name>
+        <validation.interface.bson.schema.name>${validation.schema.prefix}${core.interface.json.schema.name}</validation.interface.bson.schema.name>
+        <validation.pfam.bson.schema.name>${validation.schema.prefix}${core.pfam.json.schema.name}</validation.pfam.bson.schema.name>
+        <validation.uniprot.bson.schema.name>${validation.schema.prefix}${core.uniprot.json.schema.name}</validation.uniprot.bson.schema.name>
+        <validation.pubmed.bson.schema.name>${validation.schema.prefix}${core.pubmed.json.schema.name}</validation.pubmed.bson.schema.name>
+        <validation.ncbi.bson.schema.name>${validation.schema.prefix}${core.ncbi.json.schema.name}</validation.ncbi.bson.schema.name>
+        <!-- groups -->
+        <validation.group.membership.bson.schema.name>${validation.schema.prefix}${group.membership.json.schema.name}</validation.group.membership.bson.schema.name>
+        <validation.group.entry.bson.schema.name>${validation.schema.prefix}${group.entry.json.schema.name}</validation.group.entry.bson.schema.name>
+        <validation.group.polymer.entity.bson.schema.name>${validation.schema.prefix}${group.polymer.entity.json.schema.name}</validation.group.polymer.entity.bson.schema.name>
+        <validation.group.non_polymer.entity.bson.schema.name>${validation.schema.prefix}${group.non_polymer.entity.json.schema.name}</validation.group.non_polymer.entity.bson.schema.name>
+        <validation.group.provenance.bson.schema.name>${validation.schema.prefix}${group.provenance.json.schema.name}</validation.group.provenance.bson.schema.name>
+        <!-- trees -->
+        <validation.graph.bson.schema.name>${validation.schema.prefix}${core.graph.json.schema.name}</validation.graph.bson.schema.name>
+        <!-- shape -->
+        <validation.shape.bson.schema.name>${validation.schema.prefix}${shape.json.schema.name}</validation.shape.bson.schema.name>
+        <!-- annotations -->
+        <validation.annotations.uniprot.bson.schema.name>${validation.schema.prefix}${annotations.uniprot.json.schema.name}</validation.annotations.uniprot.bson.schema.name>
+        <validation.annotations.polymer.entity.bson.schema.name>${validation.schema.prefix}${annotations.polymer.entity.json.schema.name}</validation.annotations.polymer.entity.bson.schema.name>
+        <validation.annotations.polymer.entity.instance.bson.schema.name>${validation.schema.prefix}${annotations.polymer.entity.instance.json.schema.name}</validation.annotations.polymer.entity.instance.bson.schema.name>
+        <validation.annotations.interface.polymer.entity.instance.bson.schema.name>${validation.schema.prefix}${annotations.interface.polymer.entity.instance.json.schema.name}</validation.annotations.interface.polymer.entity.instance.bson.schema.name>
+        <!-- sequence coordinates -->
+        <validation.sequence.coordinates.alignments.bson.schema.name>${validation.schema.prefix}${sequence.coordinates.alignments.json.schema.name}</validation.sequence.coordinates.alignments.bson.schema.name>
+        <validation.sequence.coordinates.annotations.bson.schema.name>${validation.schema.prefix}${sequence.coordinates.annotations.json.schema.name}</validation.sequence.coordinates.annotations.bson.schema.name>
+        <validation.sequence.coordinates.sequences.bson.schema.name>${validation.schema.prefix}${sequence.coordinates.sequences.json.schema.name}</validation.sequence.coordinates.sequences.bson.schema.name>
+        <validation.sequence.coordinates.map.bson.schema.name>${validation.schema.prefix}${sequence.coordinates.map.json.schema.name}</validation.sequence.coordinates.map.bson.schema.name>
+        <!-- embeddings -->
+        <validation.embeddings.bson.schema.name>${validation.schema.prefix}${embeddings.json.schema.name}</validation.embeddings.bson.schema.name>
+        <validation.embeddings.sequences.bson.schema.name>${validation.schema.prefix}${embeddings.sequences.json.schema.name}</validation.embeddings.sequences.bson.schema.name>
+        <validation.embeddings.entity.to.sequence.bson.schema.name>${validation.schema.prefix}${embeddings.entity.to.sequence.json.schema.name}</validation.embeddings.entity.to.sequence.bson.schema.name>
 
     </properties>
 
