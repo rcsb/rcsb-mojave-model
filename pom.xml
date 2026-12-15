@@ -11,7 +11,7 @@
 
     <groupId>org.rcsb</groupId>
     <artifactId>rcsb-mojave-model</artifactId>
-    <version>1.61.5-SNAPSHOT</version>
+    <version>1.63.2-SNAPSHOT</version>
 
     <!-- https://central.sonatype.org/pages/apache-maven.html -->
     <!-- https://github.com/chhh/sonatype-ossrh-parent/blob/master/pom.xml -->
@@ -259,9 +259,10 @@
         <embeddings.sequences.json.schema.name>embeddings_sequences.json</embeddings.sequences.json.schema.name>
         <embeddings.entity.to.sequence.json.schema.name>embeddings_entity_to_sequence.json</embeddings.entity.to.sequence.json.schema.name>
 
-        <!-- VALIDATION SCHEMA NAMES -->
-        <!-- cores -->
+        <!-- VALIDATION SCHEMA FILE NAME PREFIX -->
         <validation.schema.prefix>validation-</validation.schema.prefix>
+        <!-- VALIDATION SCHEMA NAMES: needed by SchemaResolver/SchemaRegistry via model.module.properties -->
+        <!-- cores -->
         <validation.assembly.bson.schema.name>${validation.schema.prefix}${core.assembly.json.schema.name}</validation.assembly.bson.schema.name>
         <validation.polymer.entity.instance.bson.schema.name>${validation.schema.prefix}${core.polymer.entity.instance.json.schema.name}</validation.polymer.entity.instance.bson.schema.name>
         <validation.interface.bson.schema.name>${validation.schema.prefix}${core.interface.json.schema.name}</validation.interface.bson.schema.name>
@@ -875,7 +876,7 @@
                         </configuration>
                     </execution>
 
-                    <!-- GENERATE VALIDATION SCHEMAS: one validation schema per schema file of each folder, named after it -->
+                    <!-- GENERATE VALIDATION SCHEMAS (one per schema file in each folder) -->
                     <execution>
                         <id>generate-validation-schemas-core</id>
                         <phase>generate-sources</phase>
