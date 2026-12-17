@@ -93,6 +93,10 @@
                   "full-text",
                   "suggest"
                ],
+               "rcsb_suggest_context": [
+                  "completion",
+                  "n-grams"
+               ],
                "rcsb_full_text_priority": 20,
                "rcsb_description": [
                   {
@@ -168,6 +172,9 @@
                "rcsb_search_context": [
                   "exact-match"
                ],
+               "rcsb_suggest_context": [
+                  "completion"
+               ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
                   {
@@ -230,6 +237,9 @@
                "description": "A flag to indicate if the CCD can be used to represent a protein modification.",
                "rcsb_search_context": [
                   "exact-match"
+               ],
+               "rcsb_suggest_context": [
+                  "completion"
                ],
                "rcsb_full_text_priority": 10,
                "rcsb_enum_annotated": [
@@ -447,6 +457,9 @@
                "rcsb_search_context": [
                   "exact-match"
                ],
+               "rcsb_suggest_context": [
+                  "completion"
+               ],
                "rcsb_full_text_priority": 10,
                "rcsb_enum_annotated": [
                   {
@@ -636,6 +649,9 @@
                   "description": "This data item identifies if this is a bond between a metal and a pi system (alkene, arene, etc).",
                   "rcsb_search_context": [
                      "exact-match"
+                  ],
+                  "rcsb_suggest_context": [
+                     "completion"
                   ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
@@ -884,6 +900,9 @@
                   "rcsb_search_context": [
                      "exact-match"
                   ],
+                  "rcsb_suggest_context": [
+                     "completion"
+                  ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
                      {
@@ -951,6 +970,9 @@
                      "description": "An array of descriptors for the coordination environment of an atom. \n     The descriptor is derived from observed coordination environments in\n\t atomic coordinate files.",
                      "rcsb_search_context": [
                         "exact-match"
+                     ],
+                     "rcsb_suggest_context": [
+                        "completion"
                      ],
                      "rcsb_full_text_priority": 10,
                      "rcsb_description": [
@@ -1479,6 +1501,9 @@
                   "rcsb_search_context": [
                      "exact-match"
                   ],
+                  "rcsb_suggest_context": [
+                     "completion"
+                  ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_enum_annotated": [
                      {
@@ -1676,6 +1701,9 @@
                      "description": "Chemical component identifier for the amino acid residue that is being modified.",
                      "rcsb_search_context": [
                         "exact-match"
+                     ],
+                     "rcsb_suggest_context": [
+                        "completion"
                      ],
                      "rcsb_full_text_priority": 10,
                      "rcsb_description": [
@@ -1895,6 +1923,9 @@
                   "description": "The type of protein modification.",
                   "rcsb_search_context": [
                      "exact-match"
+                  ],
+                  "rcsb_suggest_context": [
+                     "completion"
                   ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
@@ -2915,6 +2946,9 @@
                   "exact-match",
                   "full-text"
                ],
+               "rcsb_suggest_context": [
+                  "completion"
+               ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
                   {
@@ -3027,6 +3061,9 @@
                "rcsb_search_context": [
                   "exact-match",
                   "suggest"
+               ],
+               "rcsb_suggest_context": [
+                  "completion"
                ],
                "rcsb_full_text_priority": 20,
                "rcsb_description": [
@@ -3150,6 +3187,9 @@
                "description": "Defines the structural classification of the entity.",
                "rcsb_search_context": [
                   "exact-match"
+               ],
+               "rcsb_suggest_context": [
+                  "completion"
                ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
@@ -3920,6 +3960,9 @@
                   "rcsb_search_context": [
                      "exact-match"
                   ],
+                  "rcsb_suggest_context": [
+                     "completion"
+                  ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
                      {
@@ -3956,6 +3999,9 @@
                      "exact-match",
                      "full-text"
                   ],
+                  "rcsb_suggest_context": [
+                     "completion"
+                  ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
                      {
@@ -3974,6 +4020,9 @@
                   "rcsb_search_context": [
                      "exact-match",
                      "full-text"
+                  ],
+                  "rcsb_suggest_context": [
+                     "completion"
                   ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
@@ -4030,6 +4079,9 @@
                   "description": "A type or category of the annotation.",
                   "rcsb_search_context": [
                      "exact-match"
+                  ],
+                  "rcsb_suggest_context": [
+                     "completion"
                   ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_enum_annotated": [
@@ -4113,6 +4165,9 @@
                            "rcsb_search_context": [
                               "exact-match"
                            ],
+                           "rcsb_suggest_context": [
+                              "completion"
+                           ],
                            "rcsb_full_text_priority": 10,
                            "rcsb_description": [
                               {
@@ -4137,6 +4192,9 @@
                            "rcsb_search_context": [
                               "exact-match",
                               "full-text"
+                           ],
+                           "rcsb_suggest_context": [
+                              "completion"
                            ],
                            "rcsb_full_text_priority": 10,
                            "rcsb_description": [
@@ -4322,6 +4380,9 @@
                   "exact-match",
                   "suggest"
                ],
+               "rcsb_suggest_context": [
+                  "completion"
+               ],
                "rcsb_full_text_priority": 20,
                "rcsb_description": [
                   {
@@ -4350,6 +4411,9 @@
                "rcsb_search_context": [
                   "exact-match"
                ],
+               "rcsb_suggest_context": [
+                  "completion"
+               ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
                   {
@@ -4370,6 +4434,9 @@
                "description": "The BIRD definition identifier.",
                "rcsb_search_context": [
                   "exact-match"
+               ],
+               "rcsb_suggest_context": [
+                  "completion"
                ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
@@ -4392,6 +4459,9 @@
                "description": "A unique identifier for the chemical definition in this container.",
                "rcsb_search_context": [
                   "exact-match"
+               ],
+               "rcsb_suggest_context": [
+                  "completion"
                ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
@@ -4445,6 +4515,9 @@
                "description": "Standard IUPAC International Chemical Identifier (InChI) descriptor key\n for the chemical component\n\n InChI, the IUPAC International Chemical Identifier,\n by Stephen R Heller, Alan McNaught, Igor Pletnev, Stephen Stein and Dmitrii Tchekhovskoi,\n Journal of Cheminformatics, 2015, 7:23",
                "rcsb_search_context": [
                   "exact-match"
+               ],
+               "rcsb_suggest_context": [
+                  "completion"
                ],
                "rcsb_full_text_priority": 10,
                "rcsb_description": [
@@ -4827,6 +4900,9 @@
                   "rcsb_search_context": [
                      "exact-match"
                   ],
+                  "rcsb_suggest_context": [
+                     "completion"
+                  ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
                      {
@@ -4864,6 +4940,9 @@
                   "description": "The resource name for the related chemical reference.",
                   "rcsb_search_context": [
                      "exact-match"
+                  ],
+                  "rcsb_suggest_context": [
+                     "completion"
                   ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_enum_annotated": [
@@ -5078,6 +5157,9 @@
                      "full-text",
                      "suggest"
                   ],
+                  "rcsb_suggest_context": [
+                     "n-grams"
+                  ],
                   "rcsb_full_text_priority": 20,
                   "rcsb_description": [
                      {
@@ -5128,6 +5210,9 @@
                   "rcsb_search_context": [
                      "exact-match"
                   ],
+                  "rcsb_suggest_context": [
+                     "completion"
+                  ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_description": [
                      {
@@ -5157,6 +5242,9 @@
                   "description": "This data item contains the synonym type.",
                   "rcsb_search_context": [
                      "exact-match"
+                  ],
+                  "rcsb_suggest_context": [
+                     "completion"
                   ],
                   "rcsb_full_text_priority": 10,
                   "rcsb_enum_annotated": [
@@ -5402,6 +5490,9 @@
          "description": "A unique identifier for the chemical definition in this container.",
          "rcsb_search_context": [
             "exact-match"
+         ],
+         "rcsb_suggest_context": [
+            "completion"
          ],
          "rcsb_full_text_priority": 10,
          "rcsb_description": [
